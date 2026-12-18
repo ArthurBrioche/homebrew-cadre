@@ -2,8 +2,7 @@ cask "cadre" do
   version "1.2.6"
   sha256 "6537177b7eb0dbdd168acf59e45232f88c692b7f5236a57e410dd942692b7c33"
 
-  url "https://github.com/ArthurBrioche/cutro-releases/releases/download/v#{version}/CADRE.dmg",
-      verified: "github.com/ArthurBrioche/cutro-releases/"
+  url "https://github.com/ArthurBrioche/cutro-releases/releases/download/v#{version}/CADRE.dmg"
   name "Cadre"
   desc "AI screen recorder with non-destructive editing and local MCP automation"
   homepage "https://cadre.cam/"
