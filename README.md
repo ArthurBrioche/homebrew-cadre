@@ -4,8 +4,10 @@ This is Cadre's first-party Homebrew tap. It installs the same Apple Silicon
 disk image published on [Cadre's release page](https://cadre.cam/release-notes.html),
 with its version and SHA-256 pinned in the cask.
 
-Cadre is a macOS screen recorder with a non-destructive editor and a local MCP
-integration for agent-assisted recording and editing.
+[Cadre](https://cadre.cam/) is a macOS screen recorder with automatic zoom, a
+non-destructive editor and a local MCP integration for agent-assisted recording
+and editing. See [how automatic zoom works](https://cadre.cam/guides/automatic-zoom-mac.html)
+and [how to edit a recording with Claude](https://cadre.cam/guides/edit-video-with-claude-mcp.html).
 
 ## Install
 
